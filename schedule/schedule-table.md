@@ -23,5 +23,5 @@
 |19 Nov 26 | Data Acquisition III   |[Slides](slides/data-acquisition-web-scraping.qmd)  | Case Study 2 Due at 11:59pm     |
 |24 Nov 26 | Data Ownership     |[Slides](slides/data-ownership.qmd)   |  Data Acquisition Worksheet Due at 11:59pm         |
 |26 Nov 26 | Data Privacy    |   [Slides](slides/data-privacy-1.qmd)     |      |
-|01 Dec 26 |  Data Privacy    |[Slides]()   |          |
-|03 Dec 26 | Indigenous Data   | Guest lecture  | Case Study 3 and Data Privacy Worksheet Due **Dec 7th at 11:59pm** |         
+|01 Dec 26 |  Data Privacy    |[Slides](slides/data-privacy-2.qmd)   |          |
+|03 Dec 26 | Indigenous Data   | Guest lecture  | Data Privacy Worksheet due **Dec 7th at 11:59pm**, Case Study 3 due **Dec 9th at 11:59pm** |         
