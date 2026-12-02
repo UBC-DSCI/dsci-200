@@ -1,0 +1,217 @@
+---
+title: "Case Study III: Data Acquisition, Privacy, and Ownership"
+subtitle: "DSCI 200"
+format:
+  html
+editor: visual
+---
+
+## Intro
+
+Welcome to the third case study in DSCI 200! In this last case study, you will explore and practice some of the topics that you learned related to data acquisition, privacy, and ownership. As usual, this project is divided into milestones and tasks that align with the course material, allowing you to work on them progressively as you advance through the lectures.
+
+Each question will have a specific point value assigned to it. Points will be distributed across different components of the question depending on the question type. For each question, you will see the rubric items associated with that question along with their corresponding point values (for example, *Reasoning: 5 points*). We will be using publicly available rubrics from the UBC MDS program, so for more details about each rubric type please visit <https://github.com/UBC-MDS/public/tree/master/rubric>.
+
+### Setup
+
+Before diving into the case study, let’s make sure all the required packages are available. If any are missing, you can install them by uncommenting the relevant lines below (i.e., remove the `#` symbol before the install command).
+
+```{r install packages, message=FALSE, warning=FALSE}
+#| warning: false
+#install.packages('tidyverse')
+#install.packages('httr')
+#install.packages('arrow')
+#install.packages('jsonlite')
+#install.packages('rvest')
+#install.packages('robotstxt')
+```
+
+Once all the necessary packages are installed, load them with:
+
+```{r load libraries, message=FALSE, warning=FALSE}
+library(tidyverse)
+library(httr)
+library(arrow)
+library(jsonlite)
+library(rvest)
+library(robotstxt)
+```
+
+### Presentation
+
+Do not respond to written questions inside code cells as comments!
+
+- Use Markdown cells provided for explanatory text.
+  
+- Use code cells provided for code. Use code comments to clarify the code, making it easier to understand and follow.
+
+### Submission Instructions
+
+Each submission will be made on Gradescope (accessible via Canvas). You will use Jupyter to communicate the questions asked, the analyses performed, and the conclusions reached. Your submission must include:
+
+1.  Jupyter notebook (`.ipynb` file)
+2.  Rendered final document (`.pdf` file)
+
+## The Data
+
+In this case study, several data sources are available for you to work with. For Milestone 1, you will choose one data source from the list provided below, categorized by data acquisition type. For Milestone 2, all students will work with the Ontario API. 
+
+### Web Scraping
+
+**Books to Scrape**
+
+-   The `Books to Scrape` website loves to be scraped! It is a fictional e‑commerce-style website intentionally designed as a safe sandbox for practicing web scraping, offering 1,000 book listings complete with titles, prices, availability, ratings, and artwork. Note that all content is randomly generated and holds no real commercial value. Visit [here](https://books.toscrape.com/index.html).
+
+
+### Parquet files
+
+**NYC TLC Trip Record Data**
+
+-   The `NYC TLC Trip Record Data` is a publicly available data set provided by the New York City Taxi and Limousine Commission (NYC TLC). It contains information such as pickup and drop-off dates and times, locations, trip distances, fares, and payment types collected from taxis in New York City (Both Yellow and Green taxi). This data set is used for transportation analysis, urban planning, and research on mobility patterns in New York City. Visit [here](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).
+
+**BTS TranStats Data**
+
+-   The `BTS TranStats Data` is a comprehensive repository of U.S. transportation statistics maintained by the Bureau of Transportation Statistics (BTS). It includes detailed data sets on airline on-time performance, flight delays, and other key aviation metrics. Visit [here](https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr).
+
+In the following milestones, you will work with data sources, acquire and clean data responsibly, and apply privacy techniques to protect sensitive information.
+
+## 🏁 Milestone 1: Data Acquisition & Ownership (40 points)
+
+We will begin by putting into practice the data acquisition and ownership topics we studied in class in the upcoming tasks below.
+
+### Task 1: Choose your favourite data set (3 points)
+
+Before moving forward, it’s important to understand the context behind your data. In this task, you will select and explore **one dataset** from the two different types of data resources provided. 
+
+1.  **(Writing 3 points)** Choose **one out of the three** online resources described above and name it here. Write a short introduction (3–5 sentences) that describes the dataset and its context.
+
+Use the following guiding questions to help structure your response (you do not need to include all of them in your answer):
+
+-   What is the purpose of this resource?
+
+-   What kinds of variables or data types are included?
+
+-   How do you think the data was collected or generated?
+
+-   Who might find this data useful, and for what kinds of questions?
+
+### Task 2: Acquire Data (25 points)
+
+Now that you have chosen and explored your dataset, it’s time to collect the data in a responsible and reproducible way. In this task, you will apply the skills learned in class to programmatically access your data - whether by scraping a webpage or loading a structured file (e.g., Parquet). The method you use depends on the type of data you selected.
+
+Before doing so, you are expected to consider the ethical and legal aspects of accessing the data. This includes checking whether the data can be scraped or accessed automatically, reviewing the website’s terms of service, and thinking critically about what you intend to extract.
+
+Once confirmed, you will write `R` code to read and clean the data, and produce a well-defined data frame to work with in future tasks. Be thoughtful and precise in both your reasoning and your code. Be sure to answer all questions in this task.
+
+2.  **(Coding/Mechanics 2 points + Reasoning 3 points)** Before accessing your chosen data source, review its terms of use, licensing conditions, and any restrictions on data collection. For example, if your data source requires web scraping, use tools like the `robotstxt` package to check whether automated access is permitted. Clearly explain your findings and any restrictions that apply to your data collection and use.
+
+3.  **(Writing 5 points)** Once you have confirmed that accessing the selected online resource is permitted, explain what your goal is when reading in this dataset. In other words, clearly describe your intended tibble, including the variables you plan to read.
+
+4.  **(Coding 10 points)** Write `R` code to read and clean your dataset using the tools we covered in class (e.g., using packages `rvest` or `arrow`). Save the result in a `tibble`, and make sure the data is tidy and ready for analysis. Save a local copy of your raw data before performing any cleaning, processing, or transformation.
+
+5.  **(Coding 3 points + Writing 2 points)** This might be a good opportunity to revisit the EDA skills we developed in previous case studies!
+
+First, formulate a question you would like to answer using your dataset. Then, generate a plot that helps you answer that question. In your response, include:
+
+- The question you formulated.
+- The `R` code used to generate the plot.
+- The resulting plot, with appropriate labels and formatting.
+- An interpretation of the plot that addresses your question.
+
+### Task 3: Data Ownership (12 points)
+
+You have now selected and begun working with a dataset from the options provided. In this task, you will reflect on the ownership, licensing, and ethical use of the data source. These questions are meant to help you critically apply the concepts discussed in lecture. Be sure to answer all questions.
+
+6.  **(Reasoning 2 points)** Does the fact that the datasets in the list provided are publicly available mean that anyone is allowed to use them for anything? Why or why not? Briefly reflect on the difference between having access to data and having rights to use, redistribute, or profit from it.
+
+7.  **(Reasoning 2 points)** For the selected data set, identify who owns or controls the data (e.g., an organization, private entity, company, or government agency). How might this affect what you are allowed to do with the data? (**Hint:** Consider reviewing the data portal's terms of use or license to answer this question).
+
+8.  **(Reasoning 3 points + Writing 2 points)** What license (if any) is associated with your dataset? Describe what that license does or does not allow. For example, are you allowed to reuse, modify, or redistribute the data? Are there any restrictions for commercial use? If no license is specified, explain how that affects your use.
+
+9. **(Reasoning 3 points)** Briefly discuss how your data source aligns (or does not align) with the FAIR principles (Findable, Accessible, Interoperable, Reusable) that you learned in lecture.
+
+## 🏁 Milestone 2: Data Privacy (50 points)
+
+Great job completing the first milestone of this case study! In Milestone 2, we will shift our focus to accessing data through an API, critically assessing data privacy risks, and applying privacy-preserving techniques while maintaining data utility, using the **Ontario Public Sector Salary Disclosure** dataset.
+
+**Ontario Public Sector Salary Disclosure API**
+
+The Ontario Public Sector Salary Disclosure dataset provides information about the remuneration of public-sector employees in Ontario, including employee names, employers, job titles, salaries, and taxable benefits. The data are published annually by the Government of Ontario and can be accessed through its Open Data API. Visit the [dataset page here](https://data.ontario.ca/en/dataset/public-sector-salary-disclosure-2020/resource/23172a73-7b85-49bd-9064-d600d2b21d37).
+
+
+### Task 4: Acquire Data through an API (10 points)
+
+As in Milestone 1, this task focuses on data acquisition while considering the ethical and legal aspects of accessing and using the data.
+
+10. **(Reasoning 5 points)** Review the data source's documentation, terms of use, licensing conditions, and any requirements or restrictions associated with accessing the data through the API. Clearly explain your findings and provide links to the relevant sources.
+
+11. **(Coding 5 points)** Recall the API techniques covered in class to retrieve the first 500 observations from the Ontario Public Sector Salary Disclosure API, parse the JSON response, and create a tidy `tibble`.
+
+**Tips for accessing the API**:
+
+- Look for **Use the data API** and click **CKAN Data API calls**.
+- Find the example URL for retrieving records.
+- Use this URL as a starting point for your API request in `R` and modify its query parameters as needed.
+
+### Task 5: Data Classification and Anonymization Strategies (20 points)
+
+In this task, you will identify and classify variables based on their privacy risk, and then choose from a set of anonymization strategies to reduce identifiability. Answer the three required questions and choose and answer only one of the two options for Question 14.
+
+**Required:**
+
+12. **(Reasoning 3 points + Writing 2 points)** Identify which variables in your data set are **Direct identifiers**, **Quasi-identifiers** and **Sensitive attributes**. Provide a brief justification for your classification.
+
+13. **(Coding 2 points + Reasoning 3 points)** Apply suppression to any variable that you believe increases re-identification risk. Justify your decision.
+
+Choose **ONE** of the following:
+
+14. **(Coding 2 points + Reasoning 3 points)** Apply generalization to at least one quasi-identifier variable to reduce identifiability. Explain your reasoning and any trade-offs.
+
+14. **(Coding 2 points + Reasoning 3 points)** Discretize one continuous numerical sensitive attribute into meaningful groups (e.g., salary ranges). Explain your reasoning and any trade-offs.
+
+**Required:**
+
+15. **(Reasoning 3 points + Writing 2 points)** Reflect on whether the transformed variables you used (generalized, discretized, suppressed, etc.) might still pose a risk of re-identification when combined with other information. Provide reasoning without referring to specific lecture examples.
+
+### Task 6: Add Noise and Evaluate Privacy Risks (10 points)
+
+In this task, add noise to one numerical variable by introducing small random variations using a Normal distribution. Then, discuss how this protects privacy and any drawbacks for analysis. Finally, reflect on any remaining privacy risks that may persist even after anonymization techniques are applied. Answer the first question and choose and answer one of the two options for Question 17.
+
+**Required:**
+
+16. **(Coding 5 points)** Add noise to one numerical variable in your data set by introducing small random variations, as we learned in the lecture. For this question you can consider a Normal distribution with a mean and standard deviation of your choice.
+
+Answer **one** of the following two questions.
+
+17. **(Reasoning 3 points + Writing 2 points)** After adding noise, discuss how this technique enhances privacy protection in your dataset and what the potential drawbacks are for data analysis. Please answer in the context of your dataset.
+
+17. **(Reasoning 3 points + Writing 2 points)** Reflect on how your choice of the mean and standard deviation of the noise affects the balance between privacy protection and data utility. Discuss what would happen if you increased or decreased the standard deviation of the noise, and justify your choices in the context of your dataset.
+
+### Task 7: Applying Privacy Models: k-Anonymity and l-Diversity (10 points)
+In this task, you will apply the privacy models introduced in class to evaluate the effectiveness of your anonymization strategies. Answer both questions.
+
+18. **(Reasoning 3 points + Coding 2 points)** Evaluate the level of $k$-anonymity in your dataset using a combination of quasi-identifiers. Describe your approach, report your results, and explain their implications for privacy protection. Support your answer with `R` code.
+
+19. **(Reasoning 3 points + Coding 2 points)** Evaluate the level of $l$-diversity with respect to a sensitive attribute using the same combination of quasi-identifiers as in the previous question. Describe your approach, report your results, and explain their implications for privacy protection. Support your answer with `R` code.
+
+## Declaration of use of AI tools (Mechanics 5 points)
+
+Using AI tools (e.g., ChatGPT, Copilot, Claude) is permitted only as a support tool for debugging code or editing and improving wording. **Copying and pasting AI-generated answers is not allowed** and will result in zero points for the affected question(s). You must understand and be able to explain all parts of your submission.
+
+Briefly indicate whether you used any AI tools and, if so, how you used them. If you did not use any AI tools, explicitly state this in your submission.
+
+## Reproducibility and Organization Checklist (5 points)
+
+Here are the criteria we’re looking for:
+
+- Use the template provided.
+
+- Do not respond to written questions inside code cells as comments!
+
+- Don't forget your AI declaration.
+
+- The document should read sensibly from top to bottom, with no major continuity errors. All output is recent and relevant. All required files are present in the submission and viewable without errors. Examples of errors: Missing plots, “Sorry about that, but we can’t show files that are this big right now” messages, error messages from broken `R` code. All of these output files are up-to-date.
+
+
+
+
