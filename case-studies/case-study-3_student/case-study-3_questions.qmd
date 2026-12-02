@@ -66,11 +66,11 @@ In this case study, several data sources are available for you to work with. For
 
 **NYC TLC Trip Record Data**
 
-- The `NYC TLC Trip Record Data` is a publicly available data set provided by the New York City Taxi and Limousine Commission (NYC TLC). It contains information such as pickup and drop-off dates and times, locations, trip distances, fares, and payment types collected from taxis in New York City (Both Yellow and Green taxi). This data set is used for transportation analysis, urban planning, and research on mobility patterns in New York City. Visit [here](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).
+- The `NYC TLC Trip Record Data` is a publicly available dataset provided by the New York City Taxi and Limousine Commission (NYC TLC). It contains information such as pickup and drop-off dates and times, locations, trip distances, fares, and payment types collected from taxis in New York City (Both Yellow and Green taxi). This dataset is used for transportation analysis, urban planning, and research on mobility patterns in New York City. Visit [here](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).
 
 **BTS TranStats Data**
 
-- The `BTS TranStats Data` is a comprehensive repository of U.S. transportation statistics maintained by the Bureau of Transportation Statistics (BTS). It includes detailed data sets on airline on-time performance, flight delays, and other key aviation metrics. Visit [here](https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr).
+- The `BTS TranStats Data` is a comprehensive repository of U.S. transportation statistics maintained by the Bureau of Transportation Statistics (BTS). It includes detailed datasets on airline on-time performance, flight delays, and other key aviation metrics. Visit [here](https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr).
 
 In the following milestones, you will work with data sources, acquire and clean data responsibly, and apply privacy techniques to protect sensitive information.
 
@@ -78,7 +78,7 @@ In the following milestones, you will work with data sources, acquire and clean 
 
 We will begin by putting into practice the data acquisition and ownership topics we studied in class in the upcoming tasks below.
 
-### Task 1: Choose your favourite data set (3 points)
+### Task 1: Choose your favourite dataset (3 points)
 
 Before moving forward, it’s important to understand the context behind your data. In this task, you will select and explore **one dataset** from the two different types of data resources provided.
 
@@ -123,7 +123,7 @@ You have now selected and begun working with a dataset from the options provided
 
 6.  **(Reasoning 2 points)** Does the fact that the datasets in the list provided are publicly available mean that anyone is allowed to use them for anything? Why or why not? Briefly reflect on the difference between having access to data and having rights to use, redistribute, or profit from it.
 
-7.  **(Reasoning 2 points)** For the selected data set, identify who owns or controls the data (e.g., an organization, private entity, company, or government agency). How might this affect what you are allowed to do with the data? (**Hint:** Consider reviewing the data portal's terms of use or license to answer this question).
+7.  **(Reasoning 2 points)** For the selected dataset, identify who owns or controls the data (e.g., an organization, private entity, company, or government agency). How might this affect what you are allowed to do with the data? (**Hint:** Consider reviewing the data portal's terms of use or license to answer this question).
 
 8.  **(Reasoning 3 points + Writing 2 points)** What license (if any) is associated with your dataset? Describe what that license does or does not allow. For example, are you allowed to reuse, modify, or redistribute the data? Are there any restrictions for commercial use? If no license is specified, explain how that affects your use.
 
@@ -157,7 +157,7 @@ In this task, you will identify and classify variables based on their privacy ri
 
 **Required:**
 
-12. **(Reasoning 3 points + Writing 2 points)** Identify which variables in your data set are **Direct identifiers**, **Quasi-identifiers** and **Sensitive attributes**. Provide a brief justification for your classification.
+12. **(Reasoning 3 points + Writing 2 points)** Identify which variables in your dataset are **Direct identifiers**, **Quasi-identifiers** and **Sensitive attributes**. Provide a brief justification for your classification.
 
 13. **(Coding 2 points + Reasoning 3 points)** Apply suppression to any variable that you believe increases re-identification risk. Justify your decision.
 
@@ -177,7 +177,7 @@ In this task, add noise to one numerical variable by introducing small random va
 
 **Required:**
 
-16. **(Coding 5 points)** Add noise to one numerical variable in your data set by introducing small random variations, as we learned in the lecture. For this question you can consider a Normal distribution with a mean and standard deviation of your choice.
+16. **(Coding 5 points)** Add noise to one numerical variable in your dataset by introducing small random variations, as we learned in the lecture. For this question you can consider a Normal distribution with a mean and standard deviation of your choice.
 
 Answer **one** of the following two questions.
 
