@@ -39,39 +39,38 @@ library(robotstxt)
 
 ### Presentation
 
-Do not respond to written questions inside code cells as comments!
+Use the Jupyter Notebook template provided. Do not respond to written questions inside code cells as comments!
 
 - Use Markdown cells provided for explanatory text.
-  
+
 - Use code cells provided for code. Use code comments to clarify the code, making it easier to understand and follow.
 
 ### Submission Instructions
 
-Each submission will be made on Gradescope (accessible via Canvas). You will use Jupyter to communicate the questions asked, the analyses performed, and the conclusions reached. Your submission must include:
+Each submission will be made on Gradescope (accessible via Canvas). You will use the Jupyter Notebook template provided to communicate the questions asked, the analyses performed, and the conclusions reached. Your submission must include:
 
 1.  Jupyter notebook (`.ipynb` file)
 2.  Rendered final document (`.pdf` file)
 
 ## The Data
 
-In this case study, several data sources are available for you to work with. For Milestone 1, you will choose one data source from the list provided below, categorized by data acquisition type. For Milestone 2, all students will work with the Ontario API. 
+In this case study, several data sources are available for you to work with. For Milestone 1, you will choose one data source from the list provided below, categorized by data acquisition type. For Milestone 2, all students will work with the Ontario API.
 
 ### Web Scraping
 
 **Books to Scrape**
 
--   The `Books to Scrape` website loves to be scraped! It is a fictional e‑commerce-style website intentionally designed as a safe sandbox for practicing web scraping, offering 1,000 book listings complete with titles, prices, availability, ratings, and artwork. Note that all content is randomly generated and holds no real commercial value. Visit [here](https://books.toscrape.com/index.html).
-
+- The `Books to Scrape` website loves to be scraped! It is a fictional e‑commerce-style website intentionally designed as a safe sandbox for practicing web scraping, offering 1,000 book listings complete with titles, prices, availability, ratings, and artwork. Note that all content is randomly generated and holds no real commercial value. Visit [here](https://books.toscrape.com/index.html).
 
 ### Parquet files
 
 **NYC TLC Trip Record Data**
 
--   The `NYC TLC Trip Record Data` is a publicly available data set provided by the New York City Taxi and Limousine Commission (NYC TLC). It contains information such as pickup and drop-off dates and times, locations, trip distances, fares, and payment types collected from taxis in New York City (Both Yellow and Green taxi). This data set is used for transportation analysis, urban planning, and research on mobility patterns in New York City. Visit [here](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).
+- The `NYC TLC Trip Record Data` is a publicly available data set provided by the New York City Taxi and Limousine Commission (NYC TLC). It contains information such as pickup and drop-off dates and times, locations, trip distances, fares, and payment types collected from taxis in New York City (Both Yellow and Green taxi). This data set is used for transportation analysis, urban planning, and research on mobility patterns in New York City. Visit [here](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).
 
 **BTS TranStats Data**
 
--   The `BTS TranStats Data` is a comprehensive repository of U.S. transportation statistics maintained by the Bureau of Transportation Statistics (BTS). It includes detailed data sets on airline on-time performance, flight delays, and other key aviation metrics. Visit [here](https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr).
+- The `BTS TranStats Data` is a comprehensive repository of U.S. transportation statistics maintained by the Bureau of Transportation Statistics (BTS). It includes detailed data sets on airline on-time performance, flight delays, and other key aviation metrics. Visit [here](https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr).
 
 In the following milestones, you will work with data sources, acquire and clean data responsibly, and apply privacy techniques to protect sensitive information.
 
@@ -81,19 +80,19 @@ We will begin by putting into practice the data acquisition and ownership topics
 
 ### Task 1: Choose your favourite data set (3 points)
 
-Before moving forward, it’s important to understand the context behind your data. In this task, you will select and explore **one dataset** from the two different types of data resources provided. 
+Before moving forward, it’s important to understand the context behind your data. In this task, you will select and explore **one dataset** from the two different types of data resources provided.
 
 1.  **(Writing 3 points)** Choose **one out of the three** online resources described above and name it here. Write a short introduction (3–5 sentences) that describes the dataset and its context.
 
 Use the following guiding questions to help structure your response (you do not need to include all of them in your answer):
 
--   What is the purpose of this resource?
+- What is the purpose of this resource?
 
--   What kinds of variables or data types are included?
+- What kinds of variables or data types are included?
 
--   How do you think the data was collected or generated?
+- How do you think the data was collected or generated?
 
--   Who might find this data useful, and for what kinds of questions?
+- Who might find this data useful, and for what kinds of questions?
 
 ### Task 2: Acquire Data (25 points)
 
@@ -128,7 +127,7 @@ You have now selected and begun working with a dataset from the options provided
 
 8.  **(Reasoning 3 points + Writing 2 points)** What license (if any) is associated with your dataset? Describe what that license does or does not allow. For example, are you allowed to reuse, modify, or redistribute the data? Are there any restrictions for commercial use? If no license is specified, explain how that affects your use.
 
-9. **(Reasoning 3 points)** Briefly discuss how your data source aligns (or does not align) with the FAIR principles (Findable, Accessible, Interoperable, Reusable) that you learned in lecture.
+9.  **(Reasoning 3 points)** Briefly discuss how your data source aligns (or does not align) with the FAIR principles (Findable, Accessible, Interoperable, Reusable) that you learned in lecture.
 
 ## 🏁 Milestone 2: Data Privacy (50 points)
 
@@ -137,7 +136,6 @@ Great job completing the first milestone of this case study! In Milestone 2, we 
 **Ontario Public Sector Salary Disclosure API**
 
 The Ontario Public Sector Salary Disclosure dataset provides information about the remuneration of public-sector employees in Ontario, including employee names, employers, job titles, salaries, and taxable benefits. The data are published annually by the Government of Ontario and can be accessed through its Open Data API. Visit the [dataset page here](https://data.ontario.ca/en/dataset/public-sector-salary-disclosure-2020/resource/23172a73-7b85-49bd-9064-d600d2b21d37).
-
 
 ### Task 4: Acquire Data through an API (10 points)
 
@@ -167,7 +165,7 @@ Choose **ONE** of the following:
 
 14. **(Coding 2 points + Reasoning 3 points)** Apply generalization to at least one quasi-identifier variable to reduce identifiability. Explain your reasoning and any trade-offs.
 
-14. **(Coding 2 points + Reasoning 3 points)** Discretize one continuous numerical sensitive attribute into meaningful groups (e.g., salary ranges). Explain your reasoning and any trade-offs.
+15. **(Coding 2 points + Reasoning 3 points)** Discretize one continuous numerical sensitive attribute into meaningful groups (e.g., salary ranges). Explain your reasoning and any trade-offs.
 
 **Required:**
 
@@ -185,9 +183,10 @@ Answer **one** of the following two questions.
 
 17. **(Reasoning 3 points + Writing 2 points)** After adding noise, discuss how this technique enhances privacy protection in your dataset and what the potential drawbacks are for data analysis. Please answer in the context of your dataset.
 
-17. **(Reasoning 3 points + Writing 2 points)** Reflect on how your choice of the mean and standard deviation of the noise affects the balance between privacy protection and data utility. Discuss what would happen if you increased or decreased the standard deviation of the noise, and justify your choices in the context of your dataset.
+18. **(Reasoning 3 points + Writing 2 points)** Reflect on how your choice of the mean and standard deviation of the noise affects the balance between privacy protection and data utility. Discuss what would happen if you increased or decreased the standard deviation of the noise, and justify your choices in the context of your dataset.
 
 ### Task 7: Applying Privacy Models: k-Anonymity and l-Diversity (10 points)
+
 In this task, you will apply the privacy models introduced in class to evaluate the effectiveness of your anonymization strategies. Answer both questions.
 
 18. **(Reasoning 3 points + Coding 2 points)** Evaluate the level of $k$-anonymity in your dataset using a combination of quasi-identifiers. Describe your approach, report your results, and explain their implications for privacy protection. Support your answer with `R` code.
@@ -211,7 +210,3 @@ Here are the criteria we’re looking for:
 - Don't forget your AI declaration.
 
 - The document should read sensibly from top to bottom, with no major continuity errors. All output is recent and relevant. All required files are present in the submission and viewable without errors. Examples of errors: Missing plots, “Sorry about that, but we can’t show files that are this big right now” messages, error messages from broken `R` code. All of these output files are up-to-date.
-
-
-
-
