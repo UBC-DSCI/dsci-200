@@ -5,6 +5,7 @@ project:
   resources:
     - schedule/data/currency-data.html
     - schedule/data/web-data.html
+    - "slides/*.pdf"
   render:
     - index.qmd
     - faq.qmd
