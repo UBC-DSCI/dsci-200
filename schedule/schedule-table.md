@@ -10,9 +10,9 @@
 |06 Oct 26 | Study Design  |[Slides](slides/study-design.qmd)   |          |
 |08 Oct 26 | Case Study 1 Work Period  |[Slides]()   |       Simulation I Worksheet **Due Oct 12th at 11:59pm**   |
 |13 Oct 26 | Missing Data  |[Slides](slides/missing-1.qmd)   |          |
-|15 Oct 26 | Missing Data   |[Slides](slides/missing-2.qmd)   |   Case Study I **Due Oct 15th at 11:59pm **      |
-|20 Oct 26 | Midterm Review     |[Slides]()   | Missing Data Worksheet Due at 11:59pm    |
-|22 Oct 26 |  Imputation    | |  **MIDTERM**: Oct 22-24 at ORCA        |
+|15 Oct 26 | Missing Data   |[Part I of slides](slides/missing-2.qmd)   |   Case Study I **Due Oct 15th at 11:59pm **      |
+|20 Oct 26 | Midterm Review     |Review in class   | Missing Data Worksheet Due at 11:59pm    |
+|22 Oct 26 |  Imputation    |[Part II of slides](slides/missing-2.qmd) |  **MIDTERM**: Oct 22-24 at ORCA        |
 |27 Oct 26 | Outliers and Data Anomalies I  |[Slides](slides/outliers-1.qmd)   |          |
 |29 Oct 26 26 | Outliers and Data Anomalies II |[Slides](slides/outliers-2.qmd)   |          |
 |03 Nov 26 | Outliers and Data Anomalies III  |[Slides](slides/outliers-3.qmd)   |          |
